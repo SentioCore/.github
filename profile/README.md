@@ -16,7 +16,7 @@ SENTIO is a privacy-first AI agent discovery, local browser redaction, and bound
 - **Network:** Robinhood Chain Mainnet (`Chain ID 4663` · `0x1237`)
 - **RPC Endpoint:** `https://rpc.mainnet.chain.robinhood.com`
 - **Block Explorer:** [https://robinhoodchain.blockscout.com](https://robinhoodchain.blockscout.com)
-- **Token Contract (`$SENTIO`):** Pending official deployment (`HOLDER_ACCESS_ENABLED=false` pre-launch; canonical address will be published simultaneously here and at [https://sentiocore.xyz](https://sentiocore.xyz))
+- **Token Contract (`$STIO`):** Pending official deployment (`HOLDER_ACCESS_ENABLED=false` pre-launch; canonical address will be published simultaneously here and at [https://sentiocore.xyz](https://sentiocore.xyz))
 
 ### Public Code Repositories
 

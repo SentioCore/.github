@@ -2,6 +2,8 @@
 
 **Find your agent. Keep your privacy.**
 
+CA: 0xd65bb7b4554f65f256fd8c403e6e95f14118ae91
+
 SENTIO is a privacy-first AI agent discovery, local browser redaction, and bounded execution protocol built on **Robinhood Chain** (`Chain ID 4663`).
 
 - **Website:** [https://sentiocore.xyz](https://sentiocore.xyz)
